@@ -1,11 +1,14 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: DaiHa
+- Mã nhóm dùng cho evalkit và giao diện: DAIHA
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Văn Đại | 04070 | P1 Trưởng đánh giá | T2–T3: chạy evalkit, giữ metrics_repro.md và slices.md, tính recall có trọng số theo class |
+| Đỗ Thị Huyền | 04048 | P2 Trưởng phân loại | T4: giữ triage.json và sample40.json, hợp nhất 40 episode, kiểm đủ 40/40 có mã và bằng chứng có số |
+| Triệu Hoàng Hiếu | 03294 | P3 Trưởng sửa nhãn kiêm Điều phối | T5: giữ fixes.csv; giữ giờ cả buổi, kiểm mốc nộp, push tag fixes-d28 và nop-d28, giữ quy tắc bảo mật dữ liệu |
+| Hà Huy Dũng | 03271 | P4 Trưởng báo cáo | T6: giữ report/team/group_report.md, decision.md, present.pdf |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
