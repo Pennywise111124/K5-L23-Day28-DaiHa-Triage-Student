@@ -1,5 +1,7 @@
 # Chốt hướng xử lý — Hiếu, nhóm DAIHA
 
+**Ghi chú lịch sử, đã được thay thế khi đồng bộ Git:** quyết định 0 thao tác bên dưới được ghi trước khi nhóm cung cấp kết quả T4/T5. Remote sau đó có triage.json đủ 40 mục và fixes.csv 8 thao tác; bản fixes.csv của nhóm được giữ nguyên khi hợp nhất. Không dùng ghi chú này làm căn cứ mô tả fixes.csv hiện tại. Chất lượng từng thao tác vẫn cần nhóm/coach xác minh; việc giữ tệp không có nghĩa Hiếu đã tự thực hiện kiểm LiDAR.
+
 Hiếu yêu cầu tự chốt phần việc P3/P4. Quyết định làm việc hiện tại là **Hold mô hình v2**, giữ nguyên nhãn và xuất `ket-qua/fixes.csv` chỉ có tiêu đề, **0 thao tác**. Không hiểu đây là xác nhận đồng thuận của cả nhóm hoặc kết luận của coach.
 
 ## Căn cứ

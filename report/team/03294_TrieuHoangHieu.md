@@ -15,6 +15,8 @@ Phần P4: tổng hợp recall 83.38% (5683/6816) → 79.78% (5438/6816); class 
 
 ## Phần chưa hoàn thành
 
+Cập nhật khi đồng bộ để push: GitHub đã có kết quả T4 của nhóm gồm 40 mục khớp mẫu DAIHA và fixes.csv 8 thao tác. Giữ bản sửa nhãn mới của nhóm thay cho quyết định 0 thao tác trước đó. Đây là kết quả nhận từ nhóm, không nhận là Hiếu đã tự xác minh toàn bộ episode hoặc thao tác; các ghi chú thiếu tệp dưới đây mô tả giai đoạn chuẩn bị trước cập nhật này.
+
 Đã chủ động xuất ket-qua/fixes.csv với 0 thao tác vì chưa có sửa nhãn được xác minh LiDAR; lý do tại report/team/quyet_dinh_khong_sua.md. Không coi đây là xác nhận nhãn sạch hay kết quả cải thiện. Phân loại 10 episode được giao, phản biện ít nhất 5 episode, kiểm căn cứ LiDAR, duyệt quyết định và hai mốc tag còn cần thực hiện. Không nhận các mục này là đã hoàn thành.
 
 ## Sử dụng AI
